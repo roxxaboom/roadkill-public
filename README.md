@@ -9,6 +9,7 @@ Build a struggling DIY punk band, an established touring act, a fantasy travelli
 - [Download the current beta ZIP](downloads/Roadkill-0.3.1-beta.zip) (open the file and use Download raw file).
 - [Getting started](GETTING_STARTED.md) — install, create a band and book your first show.
 - [Complete command reference](COMMANDS.md) — searchable, grouped by mechanic.
+- [What is automated?](AUTOMATION.md) — clear breakdown of automatic, model-assisted and manual mechanics.
 - [Changelog](CHANGELOG.md) · [Credits](CREDITS.md) · [Known issues](KNOWN_ISSUES.md).
 
 Paste the four JavaScript files into their corresponding AI Dungeon scenario script tabs: Library, Input, Context and Output. Back up your adventure first. Roadkill is standalone; do not overwrite other scripts or assume compatibility with a combined script.

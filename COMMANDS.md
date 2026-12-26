@@ -89,4 +89,6 @@ Phases (forward only): booked, load-in, setup, line-check, soundcheck, doors, su
 
 ## Automatic vs manual
 
+See the [full automation breakdown](AUTOMATION.md) for what the player needs to manage in this version.
+
 Model-assisted offers, phases and reviews depend on emitted and validated markers. The Automation card is instructions for the model, not the player. Accepted reviews automatically change band fame/live/approval/industry and optionally individual fame, then update tier eligibility. A clear set ending may flag review pending if no valid marker arrives. Other commands explicitly manage mechanics. Calendar and summary cards update from state; no automatic real-world clock or route planning.
